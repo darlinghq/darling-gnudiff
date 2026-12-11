@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/gnudiff/tree/gnudiff-25.40.1
+https://github.com/apple-oss-distributions/gnudiff/tree/gnudiff-35
 
 ## Updating Source
 
